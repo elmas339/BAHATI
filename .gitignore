@@ -1,0 +1,25 @@
+# Python / Django
+.venv/
+env/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Node.js / React / Next.js
+node_modules/
+.next/
+dist/
+build/
+npm-debug.log
+yarn-error.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.production
